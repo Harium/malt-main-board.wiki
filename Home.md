@@ -7,7 +7,7 @@ The main idea around Malt Board is to produce a modular plug-and-play board base
 Malt Board just care about the type of the module (Accelerometer, IR Receiver, RF Receiver, Servo Motor, Simple Brushless Motor, etc.)
 
 ### Wires/Connection
-The wires are based on USB connectors, the first wire is positive, the last wire is negative.
+The connectors are based on USB A jacks, the first wire is positive, the last wire is negative.
 
 The second wire (data+), when module is connected the main board, the data wire sends a HIGH signal, it is necessary to the main board identifies the new module.
 
