@@ -2,7 +2,7 @@ Welcome to the malt_main_board wiki!
 
 ## Main idea
 
-The main idea around Malt Board is a modular plug-and-play board based on modules that doesn't care about specific boards or sensors.
+The main idea around Malt Board is to produce a modular plug-and-play board based on modules that doesn't care about specific boards or sensors.
 
 Malt Board just care about the type of the module (Accelerometer, IR Receiver, RF Receiver, Servo Motor, Simple Brushless Motor, etc.)
 
