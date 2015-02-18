@@ -28,3 +28,5 @@ So, the main board knows the inserted module has an accelerometer and a IR recei
 Malt Board can send and receive commands based on specific protocols to accelerometer (for example).
 
 This protocol is designed to be plug-and-play.
+
+References in [useful links](https://github.com/maltboard/malt_main_board/wiki/Useful-Links).
