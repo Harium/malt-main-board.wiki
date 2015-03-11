@@ -1,4 +1,4 @@
-Welcome to the malt_main_board wiki!
+Welcome to the Malt Main Board wiki!
 
 ## Main idea
 
@@ -9,9 +9,9 @@ Malt Board just care about the type of the module (Accelerometer, IR Receiver, R
 ### Wires/Connection
 The connectors are based on USB A jacks, the first wire is positive, the last wire is negative.
 
-The second wire (data+), when module is connected the main board, the data wire sends a HIGH signal, it is necessary to the main board identifies the new module.
+The second wire (data+), is connected to the SDA pin in the main board.
 
-The third wire (data-) is necessary to start the communication between the module and the main board.
+The third wire (data-) is connected to the SCL pin in the main board.
 
 ### Protocol Draft:
 
